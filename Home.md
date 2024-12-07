@@ -1,0 +1,1 @@
+Welcome to the User Guide for the MERN-Task-Tracker! This guide describes the app's features. It also provides instructions on how to use the app.
