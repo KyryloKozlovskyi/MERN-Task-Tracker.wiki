@@ -10,7 +10,7 @@
 ## Create a New Task
 * Click on the New Task link in the navigation bar.
 * Fill in the task details.
-* Click the Create button to add the task to your list.
+* Click the Create button to add the task to the database.
 <img width="626" alt="image" src="https://github.com/user-attachments/assets/0ca33029-6b4e-43ae-9620-6c89398b8645" />
 
 ## View Tasks
