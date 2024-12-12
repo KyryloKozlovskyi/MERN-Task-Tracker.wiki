@@ -54,7 +54,7 @@ SERVER_PORT=4000
 cd backend
 nodemon server.js
 ```
-7. Start the frontend:
+7. Start the app:
 ```
 npm start
 ```
