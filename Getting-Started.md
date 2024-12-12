@@ -33,4 +33,4 @@ npm start
 ```
 
 7. Access the App: 
-* Open your browser and navigate to http://localhost:3000.
+* Open your browser and navigate to http://localhost:3000
