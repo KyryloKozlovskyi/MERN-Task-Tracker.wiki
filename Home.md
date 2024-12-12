@@ -2,7 +2,7 @@
 Welcome to the **User Guide** for the **MERN Task Tracker**. This guide describes the web app's features and provides instructions on how to use it.
 
 # MERN Task Tracker
-![logo512](https://github.com/user-attachments/assets/19d98a5b-309f-442c-b6a7-49e04c776bde)
+![logo192](https://github.com/user-attachments/assets/82f7578a-02ac-4e93-9e0e-4985029855ba)
 
 _Logo is taken from: [flaticon](https://icon-icons.com/users/e8kHOahhbGvBxS785ZGj7/icon-sets/)._
 
