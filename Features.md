@@ -42,21 +42,26 @@
 * Favorite: Mark or unmark tasks as favorites.
 <img width="1256" alt="image" src="https://github.com/user-attachments/assets/42b9c695-6fbd-4676-bee3-8a4d18c66733" />
 
+# Edit Task Page
+* Access it by clicking "Edit" button on the task you want to edit.
+* Modify task details such as title, description, status, due date, or image.
+* Press update to save changes.
+<img width="1259" alt="image" src="https://github.com/user-attachments/assets/505f7bbe-9086-4654-8d7b-213b37043098" />
+<img width="1259" alt="image" src="https://github.com/user-attachments/assets/9ba00543-0217-4e09-8d00-ffb6415a8ac4" />
 
-# Favorite Tasks
+
+# Favorite Tasks Page
 * Mark tasks as favorites using a dedicated button.
 * Access favorite tasks on a separate Favorite Tasks page.
+<img width="1259" alt="image" src="https://github.com/user-attachments/assets/6cb5f59f-6ab5-4300-ae3d-7cece5fe7823" />
+<img width="1262" alt="image" src="https://github.com/user-attachments/assets/77d5eb1d-0960-4cad-aa9f-3ebee54d5c4d" />
 
 # Dynamic Theme Switching
 **Light Mode: Bright and clean interface for daytime use.**
 **Dark Mode: A sleek, eye-friendly dark interface for nighttime or low-light environments.**
 **Toggle the theme instantly using a switch in the navigation bar.**
 
-# Image Handling
-* Upload custom images for tasks using a file upload option.
-* Provide external image URLs for flexibility.
-* Images are stored securely in the database and displayed dynamically.
-
-# File Uploads
-* File upload functionality enabled via Multer, allowing users to attach images directly to tasks.
-* Uploaded files are securely processed and stored in binary format in the database.
+# File Upload and Image Handling
+* File upload enabled via Multer, allowing users to attach images directly to tasks.
+* Uploaded files are stored in binary format in the database and displayed dynamically.
+* Images can be added via file upload or by providing a valid URL.
