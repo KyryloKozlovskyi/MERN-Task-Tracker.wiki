@@ -43,7 +43,7 @@ npm install
 
 
 5. Configure Environment Variables:
-* Create a .env file in the project root and Replace "Your MongoDB Connection String" with your database connection URI.
+    * Create a .env file in the project root and Replace "Your MongoDB Connection String" with your database connection URI.
 ```
 MONGO_URL="Your MongoDB Connection String"
 SERVER_PORT=4000
@@ -60,4 +60,4 @@ npm start
 ```
 
 8. Access the App: 
-* Open your browser and navigate to http://localhost:3000
+    * Open your browser and navigate to http://localhost:3000
