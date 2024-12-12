@@ -19,7 +19,7 @@
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/2c545b50-7db0-48c0-84a3-1eb4a0ac1e1c" />
 
 ## Edit a Task
-* On the Tasks page, click the Edit button on a task card.
+* On the All Tasks page, click the Edit button on a task card.
 * Update the task's details, status, or image.
 * Click Update to apply changes.
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/7f260f8e-bbc2-49d5-8d0b-9f91b2e27ce8" /> 
