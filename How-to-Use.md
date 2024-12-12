@@ -13,4 +13,11 @@
 * Click the Create button to add the task to your list.
 <img width="626" alt="image" src="https://github.com/user-attachments/assets/0ca33029-6b4e-43ae-9620-6c89398b8645" />
 
+**View Tasks**
+* Navigate to All Tasks using the navigation bar.
+* Browse all tasks displayed in a grid layout.
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/2c545b50-7db0-48c0-84a3-1eb4a0ac1e1c" />
+
+
+
 
