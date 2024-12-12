@@ -35,7 +35,7 @@
 * On the All Tasks page, click the Delete button on a task card.
 <img width="464" alt="image" src="https://github.com/user-attachments/assets/8896d3ac-95a4-4e5f-ad69-f12e252f3539" />
 
-## Theme Toggle
+# Theme Toggle
 * Use the theme switch in the navigation bar to toggle between Light Mode and Dark Mode.
 <img width="1172" alt="image" src="https://github.com/user-attachments/assets/15508072-bf04-4ca5-93a6-c6692d58baa8" />
 
