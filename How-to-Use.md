@@ -28,8 +28,8 @@
 ## Mark as Favorite
 * On the All Tasks page, click the Favorite button on any task card.
 * Favorite tasks are added to the Favorite Tasks page.
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/2436087c-eb7b-4069-b9e5-7d3119b314e8" />
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/22fa2b0b-55f1-4e0e-932f-a9de61a9f18a" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2436087c-eb7b-4069-b9e5-7d3119b314e8" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/22fa2b0b-55f1-4e0e-932f-a9de61a9f18a" />
 
 ## Delete a Task
 * On the All Tasks page, click the Delete button on a task card.
