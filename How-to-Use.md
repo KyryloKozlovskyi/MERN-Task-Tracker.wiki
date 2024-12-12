@@ -22,14 +22,14 @@
 * On the Tasks page, click the Edit button on a task card.
 * Update the task's details, status, or image.
 * Click Update to apply changes.
-<img width="467" alt="image" src="https://github.com/user-attachments/assets/7f260f8e-bbc2-49d5-8d0b-9f91b2e27ce8" /> 
-<img width="542" alt="image" src="https://github.com/user-attachments/assets/2bc2ba83-6c78-4d5d-a47f-5698c4bf01b9" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/7f260f8e-bbc2-49d5-8d0b-9f91b2e27ce8" /> 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/2bc2ba83-6c78-4d5d-a47f-5698c4bf01b9" />
 
 ## Mark as Favorite
 * On the All Tasks page, click the Favorite button on any task card.
 * Favorite tasks are added to the Favorite Tasks page.
-<img width="468" alt="image" src="https://github.com/user-attachments/assets/2436087c-eb7b-4069-b9e5-7d3119b314e8" />
-<img width="536" alt="image" src="https://github.com/user-attachments/assets/22fa2b0b-55f1-4e0e-932f-a9de61a9f18a" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/2436087c-eb7b-4069-b9e5-7d3119b314e8" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/22fa2b0b-55f1-4e0e-932f-a9de61a9f18a" />
 
 ## Delete a Task
 * On the All Tasks page, click the Delete button on a task card.
