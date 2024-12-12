@@ -22,7 +22,7 @@
 * On the Tasks page, click the Edit button on a task card.
 * Update the task's details, status, or image.
 * Click Update to apply changes.
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/7f260f8e-bbc2-49d5-8d0b-9f91b2e27ce8" /> 
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/7f260f8e-bbc2-49d5-8d0b-9f91b2e27ce8" /> 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/2bc2ba83-6c78-4d5d-a47f-5698c4bf01b9" />
 
 ## Mark as Favorite
