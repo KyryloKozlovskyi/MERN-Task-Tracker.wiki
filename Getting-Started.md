@@ -11,26 +11,53 @@ git clone https://github.com/KyryloKozlovskyi/MERN-Task-Tracker.git
 ```
 cd MERN-Task-Tracker
 ```
-3. Install Dependencies:
+3. Install npm packages:
 ```
 npm install
 ```
-4. Configure Environment Variables:
+4. Install the following Dependencies:
+
+    **Core Dependencies**
+    * axios - ^1.7.8
+    * react - ^18.3.1
+    * react-dom - ^18.3.1
+    * react-router-dom - ^7.0.1
+    * react-scripts - 5.0.1
+
+    **Frontend**
+    * bootstrap - ^5.3.3
+    * react-bootstrap - ^2.10.6
+    * react-switch - ^7.0.0
+
+    **Backend**
+    * express - ^4.21.1
+    * mongoose - ^8.8.3
+    * cors - ^2.8.5
+    * body-parser - ^1.20.3
+    * dotenv - ^16.4.7
+    * multer - ^1.4.5-lts.1
+
+    **Utilities**
+    * buffer - ^6.0.3
+    * web-vitals - ^2.1.4
+
+
+5. Configure Environment Variables:
 * Create a .env file in the project root and Replace "Your MongoDB Connection String" with your database connection URI.
 ```
 MONGO_URL="Your MongoDB Connection String"
 SERVER_PORT=4000
 ```
 
-5. Start the backend server:
+6. Start the backend server:
 ```
 cd backend
 nodemon server.js
 ```
-6. Start the frontend:
+7. Start the frontend:
 ```
 npm start
 ```
 
-7. Access the App: 
+8. Access the App: 
 * Open your browser and navigate to http://localhost:3000
