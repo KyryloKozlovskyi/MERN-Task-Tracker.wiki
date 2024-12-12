@@ -1,14 +1,28 @@
-# Core Features
-**Task Management**
-* Create Tasks. Add new tasks with detailed information, including:
-    * Title
-    * Description
-    * Due Date
-    * Status (Pending, In Progress, or Completed). 
-    * Image (uploaded or via URL)
-    * View Tasks: Display all tasks in a responsive grid layout.
-    * Edit Tasks: Update task details, including status and images.
-    * Delete Tasks: Remove tasks that are no longer needed from the database.
+# New Task Page
+**1. Allows users to create a new task with detailed information, including:**
+* Title
+* Description
+* Due Date
+* Status
+* Image
+<img width="1253" alt="image" src="https://github.com/user-attachments/assets/c572ffb2-d643-4383-a0a0-f14302338e6b" />
+
+**2. Status is color-coded:**
+* Blue for Pending
+* Yellow for In Progress
+* Green for Completed#
+
+<img width="347" alt="image" src="https://github.com/user-attachments/assets/02adc10a-153f-406b-8522-0707180b0248" />
+
+**3. Date can be typed-in or picked using date-picker**
+
+<img width="218" alt="image" src="https://github.com/user-attachments/assets/35f41362-0908-4e2d-ad1a-863ec0743421" />
+
+**4. Image can be attached by URL or Uploaded**
+
+<img width="1102" alt="image" src="https://github.com/user-attachments/assets/b5ae6afc-31ef-4e20-9c4b-74a6d06a4daa" />
+
+
 # Favorite Tasks
 * Mark tasks as favorites using a dedicated button.
 * Access favorite tasks on a separate Favorite Tasks page.
