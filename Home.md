@@ -7,4 +7,4 @@ The **MERN Task Tracker** is a web application that helps users manage tasks. Th
 Built using the MERN stack (MongoDB, Express.js, React.js, Node.js).
 
 # LICENCE
-This project is licensed under the [MIT Licence](https://github.com/KyryloKozlovskyi/MERN-Task-Tracker?tab=MIT-1-ov-file).
+This project is licensed under the [MIT Licence](https://github.com/KyryloKozlovskyi/MERN-Task-Tracker?tab=MIT-1-ov-file)
