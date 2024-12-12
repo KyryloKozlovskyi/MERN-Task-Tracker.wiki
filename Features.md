@@ -57,9 +57,13 @@
 <img width="1262" alt="image" src="https://github.com/user-attachments/assets/77d5eb1d-0960-4cad-aa9f-3ebee54d5c4d" />
 
 # Dynamic Theme Switching
-**Light Mode: Bright and clean interface for daytime use.**
-**Dark Mode: A sleek, eye-friendly dark interface for nighttime or low-light environments.**
-**Toggle the theme instantly using a switch in the navigation bar.**
+* Light Mode.
+* Dark Mode.
+* Toggle the theme using a switch in the navigation bar.
+
+<img width="1252" alt="image" src="https://github.com/user-attachments/assets/1ad1e6eb-d107-4c8d-91ad-22a1b8fa487c" />
+<img width="1250" alt="image" src="https://github.com/user-attachments/assets/9f180076-4adc-47ee-880f-ccd27a60b214" />
+
 
 # File Upload and Image Handling
 * File upload enabled via Multer, allowing users to attach images directly to tasks.
