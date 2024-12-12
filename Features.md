@@ -1,3 +1,11 @@
+# Navigation Bar
+**Provides Quick Access Links**
+* Favorite Tasks: Access tasks marked as favorites.
+* All Tasks: View and manage all tasks.
+* New Task: Navigate to the task creation form to add new tasks.
+* Dynamic Theme Toggle
+<img width="1256" alt="image" src="https://github.com/user-attachments/assets/5e7297be-ff22-408f-b478-f14dd82f08f1" />
+
 # New Task Page
 **1. Allows users to create a new task with detailed information, including:**
 * Title
@@ -10,7 +18,7 @@
 **2. Status is color-coded:**
 * Blue for Pending
 * Yellow for In Progress
-* Green for Completed#
+* Green for Completed
 
 <img width="347" alt="image" src="https://github.com/user-attachments/assets/02adc10a-153f-406b-8522-0707180b0248" />
 
