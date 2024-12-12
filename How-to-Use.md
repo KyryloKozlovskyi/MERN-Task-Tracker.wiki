@@ -33,6 +33,7 @@
 
 ## Delete a Task
 * On the All Tasks page, click the Delete button on a task card.
+* The task will be removed from the database.
 <img width="464" alt="image" src="https://github.com/user-attachments/assets/8896d3ac-95a4-4e5f-ad69-f12e252f3539" />
 
 # Theme Toggle
