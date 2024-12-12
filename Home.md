@@ -4,7 +4,7 @@ Welcome to the **User Guide** for the **MERN Task Tracker**. This guide describe
 # MERN Task Tracker
 ![logo192](https://github.com/user-attachments/assets/82f7578a-02ac-4e93-9e0e-4985029855ba)
 
-_Logo is taken from: [flaticon](https://icon-icons.com/users/e8kHOahhbGvBxS785ZGj7/icon-sets/)._
+_Logo is taken from: [teamleadercrm](https://icon-icons.com/users/e8kHOahhbGvBxS785ZGj7/icon-sets/)._
 
 
 The **MERN Task Tracker** is a web application that helps users manage tasks. The app includes task management features, such as creating, editing, deleting, and marking tasks as favorites, all presented in a user-friendly interface, this app also supports a dynamic theme switch.
